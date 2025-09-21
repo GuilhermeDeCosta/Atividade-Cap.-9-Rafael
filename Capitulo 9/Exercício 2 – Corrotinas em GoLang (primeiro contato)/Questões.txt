@@ -1,0 +1,11 @@
+- O que acontece com a ordem das mensagens exibidas?
+R= elas se intercalam, variando conforme o escalonador do Go
+
+- Por que as mensagens da corrotina e da função normal se intercalam?
+R= a corrotina (go escrever) é executada em concorrência com a função principal
+o tempo de execução é dividido entre as duas rotinas.
+
+- Relacione esse comportamento com a definição de **corrotinas** estudada no Capítulo 9.
+R= corrotinas são subprogramas que podem ser suspensos e retomados, permitindo execução concorrente 
+cooperativa. No Go, isso ocorre de forma automática via goroutines, proporcionando paralelismo sem necessidade 
+de controle manual de goto ou gerenciamento explícito de contexto

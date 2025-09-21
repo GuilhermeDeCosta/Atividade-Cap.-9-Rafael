@@ -1,0 +1,12 @@
+- Qual a diferença observada entre as duas versões?
+R= na versão por valor, a variável original não se altera; na versão por referência, a variável original é modificada
+
+- Por que o valor da variável só se altera na versão por referência?
+R= ao passar por valor, apenas uma cópia do dado é enviada
+já por referência, é passado o endereço de memória, permitindo alterar a variável original
+
+- Relacione essa diferença com as estratégias de passagem de parâmetros discutidas no Capítulo 9.
+R= 
+Por valor: maior segurança (não altera a variável original), mas pode consumir mais memória se os dados forem grandes
+
+Por referência: maior eficiência (não cria cópias) e permite modificações diretas, mas pode introduzir efeitos colaterais indesejados
